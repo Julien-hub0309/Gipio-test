@@ -1,0 +1,10 @@
+App(
+    appid="gpio_test",
+    name="GPIO Test",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="gpio_test_app",
+    requires=["gui"],
+    stack_size=4 * 1024,
+    fap_category="GPIO",
+    fap_version="1.0",
+)
